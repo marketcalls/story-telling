@@ -1,0 +1,38 @@
+{
+  "name": "story-telling",
+  "version": "1.0.0",
+  "description": "Context to narrated story video: Sarvam AI voiceover, FLUX 2 art, Remotion render",
+  "license": "MIT",
+  "scripts": {
+    "dev": "remotion studio",
+    "studio": "remotion studio --no-open",
+    "build": "remotion bundle",
+    "upgrade": "remotion upgrade",
+    "versions": "remotion versions",
+    "typecheck": "tsc --noEmit",
+    "draft": "tsx cli/draft.ts",
+    "generate": "tsx cli/generate.ts",
+    "story": "tsx cli/story.ts"
+  },
+  "dependencies": {
+    "@fal-ai/client": "^1.8.4",
+    "@remotion/cli": "4.0.512",
+    "@remotion/google-fonts": "4.0.512",
+    "@remotion/layout-utils": "4.0.512",
+    "@remotion/media": "4.0.512",
+    "@remotion/media-parser": "4.0.512",
+    "mediabunny": "1.50.8",
+    "react": "19.2.3",
+    "react-dom": "19.2.3",
+    "remotion": "4.0.512",
+    "sarvamai": "^1.1.8",
+    "zod": "^4.3.6"
+  },
+  "devDependencies": {
+    "@types/react": "19.2.7",
+    "@types/web": "0.0.166",
+    "dotenv": "^17.2.3",
+    "tsx": "^4.20.6",
+    "typescript": "5.9.3"
+  }
+}

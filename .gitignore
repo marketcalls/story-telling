@@ -1,0 +1,12 @@
+node_modules
+.env
+out
+build
+dist
+.DS_Store
+
+# Generated media. Keep story.json, drop the heavy assets.
+public/**/*.wav
+public/**/*.mp3
+public/**/*.jpg
+public/**/*.png

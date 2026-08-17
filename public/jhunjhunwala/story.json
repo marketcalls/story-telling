@@ -1,0 +1,145 @@
+{
+  "slug": "jhunjhunwala",
+  "compositionId": "Jhunjhunwala",
+  "orientation": "landscape",
+  "fps": 30,
+  "title": {
+    "eyebrow": "THE BIG BULL",
+    "headline": "Rs 5,000 to Rs 34,384 cr",
+    "subline": "The journey of Rakesh Jhunjhunwala"
+  },
+  "voice": {
+    "speaker": "shubh",
+    "pace": 1.05,
+    "temperature": 0.6,
+    "languageCode": "en-IN"
+  },
+  "style": {
+    "artPrompt": "flat vector cartoon illustration, bold clean black outlines, vibrant saturated colours, expressive caricature faces, warm Indian skin tones, simple graphic shapes, subtle cel shading, modern editorial cartoon poster style, no text, no lettering, no numbers, no watermark, no signature",
+    "accent": "#FFD166",
+    "background": "#04060A",
+    "displayFont": "BricolageGrotesque",
+    "textFont": "Poppins"
+  },
+  "references": {
+    "portrait": "../photo/2026-08-17_20-40-46.png",
+    "young": "../photo/young rakesh.jpg"
+  },
+  "scenes": [
+    {
+      "id": 0,
+      "narration": "Nineteen eighty five. A young chartered accountant walks into the Bombay Stock Exchange with five thousand rupees. Three decades later, that journey is worth thirty four thousand crore.",
+      "stat": { "value": "Rs 5,000", "label": "STARTING CAPITAL, 1985" },
+      "images": [
+        {
+          "id": 1,
+          "reference": "young",
+          "prompt": "Keep his face, moustache, spectacles and Indian features clearly recognisable, but make him look younger, in his mid twenties, in a plain white shirt. Place him standing confident inside a crowded nineteen eighties Bombay Stock Exchange trading ring, chalk boards and shouting brokers behind him, warm golden light."
+        },
+        {
+          "id": 5,
+          "prompt": "A small neat stack of vintage Indian rupee notes and a few coins on a wooden table beside a leather ledger and a fountain pen, single warm desk lamp, dramatic shadows, sense of a tiny beginning."
+        }
+      ],
+      "audioDurationInSeconds": 8.275,
+      "durationInFrames": 248
+    },
+    {
+      "id": 1,
+      "narration": "It began with a question for his father. Why do these prices fluctuate? His father said, check the newspaper for Gwalior Rayon. If it appears, the price will move tomorrow.",
+      "stat": null,
+      "images": [
+        {
+          "id": 3,
+          "prompt": "A nineteen seventies middle class Mumbai living room. An Indian father in a vest and lungi sits in a wooden chair reading a newspaper while his curious teenage son leans in and asks a question, ceiling fan, green painted walls, warm nostalgic light."
+        },
+        {
+          "id": 2,
+          "prompt": "Extreme close up of an old Indian financial newspaper page filled with abstract unreadable stock quote columns, a finger tracing one line, morning sunlight, dust motes in the air."
+        }
+      ],
+      "audioDurationInSeconds": 8.822,
+      "durationInFrames": 264
+    },
+    {
+      "id": 2,
+      "narration": "Nineteen eighty five, his CA was done and his capital was five thousand rupees. By nineteen eighty nine he had made twenty to twenty five lakh. Then a depression hit, and he bet on Tata Power.",
+      "stat": { "value": "Rs 20-25 lakh", "label": "EARNED BY 1989" },
+      "images": [
+        {
+          "id": 4,
+          "reference": "young",
+          "prompt": "Keep his face, moustache, spectacles and Indian features recognisable. He sits at a row of chunky beige nineteen nineties desktop computers showing green stock tables, leaning back with a knowing smile, cluttered Mumbai broker office, cool blue screen glow."
+        },
+        {
+          "id": 6,
+          "prompt": "A large Indian thermal power station at dusk, tall chimneys, transmission towers and power lines marching into the distance, glowing orange sky, a faint green upward chart line in the clouds."
+        }
+      ],
+      "audioDurationInSeconds": 9.493,
+      "durationInFrames": 284
+    },
+    {
+      "id": 3,
+      "narration": "Next came Sesa Goa, known today as Vedanta. Iron ore had crashed, the stock was underpriced, but the future was bright. And in the early nineties, the Big Bull even played the bear.",
+      "stat": null,
+      "images": [
+        {
+          "id": 8,
+          "prompt": "An open cast iron ore mine in Goa, deep red terraced earth, yellow excavators and dumper trucks, a barge loaded with ore on a river in the background, hazy tropical afternoon light."
+        },
+        {
+          "id": 7,
+          "reference": "young",
+          "prompt": "Keep his face, moustache, spectacles and Indian features recognisable. He is dressed in a white shirt, arms folded, standing beside a big stylised cartoon bear, a red falling stock chart on the wall behind, dramatic low angle, moody red and grey palette."
+        }
+      ],
+      "audioDurationInSeconds": 10.294,
+      "durationInFrames": 308
+    },
+    {
+      "id": 4,
+      "narration": "Two thousand three. He and his wife founded Rare Enterprises. In two thousand four he bought Praj Industries with the index at just five thousand five hundred, and sold near two hundred fifty times.",
+      "stat": { "value": "250x", "label": "PRAJ INDUSTRIES, FROM 2004" },
+      "images": [
+        {
+          "id": 9,
+          "reference": "portrait",
+          "prompt": "Keep his face, spectacles, grey hair and Indian features clearly recognisable. He wears a black Nehru jacket over a white shirt and sits behind a polished desk in a bright Mumbai private equity office, glass windows with the city skyline behind him, confident relaxed posture."
+        },
+        {
+          "id": 10,
+          "prompt": "A modern Indian ethanol and bio energy plant with steel tanks and pipes, engineers in helmets walking past, and a giant stylised green arrow soaring up over the plant into a blue sky."
+        }
+      ],
+      "audioDurationInSeconds": 10.165,
+      "durationInFrames": 304
+    },
+    {
+      "id": 5,
+      "narration": "Titan, his favourite. Nazara Technologies. Forbes put his net worth at thirty four thousand three hundred eighty seven crore. From five thousand rupees to a market legend.",
+      "stat": { "value": "Rs 34,387 cr", "label": "NET WORTH, FORBES, 3 JULY 2021" },
+      "images": [
+        {
+          "id": 11,
+          "reference": "portrait",
+          "prompt": "Keep his face, spectacles, grey hair and Indian features clearly recognisable. Chest up hero portrait, black Nehru jacket, broad warm smile, arms crossed, standing in front of a huge glowing green upward stock chart, celebratory golden light."
+        },
+        {
+          "id": 12,
+          "reference": "portrait",
+          "prompt": "Keep his face, spectacles, grey hair and Indian features clearly recognisable. Wide shot, black Nehru jacket, one hand raised in triumph, standing on a giant rising bar chart made of gold coins, a big stylised charging bull beside him, Mumbai skyline at sunrise."
+        }
+      ],
+      "audioDurationInSeconds": 8.678,
+      "durationInFrames": 260
+    }
+  ],
+  "outro": {
+    "headline": "India's Big Bull",
+    "subline": "RAKESH JHUNJHUNWALA, 1960 TO 2022",
+    "imageId": 12,
+    "durationInFrames": 92
+  },
+  "music": null
+}
