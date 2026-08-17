@@ -119,6 +119,18 @@ npx remotion render <CompositionId> out/<slug>.mp4 --codec h264
 
 ## Instructions
 
+0. **Check the pipeline exists before anything else.** These skills drive a
+   Remotion project. If the skills were installed on their own, `cli/` and
+   `src/` are not present yet and must be fetched once:
+
+   ```bash
+   test -f cli/generate.ts && test -f src/Root.tsx && echo present || echo missing
+   ```
+
+   If missing, run the `story-setup` skill, which fetches the project with
+   `npx --yes degit marketcalls/story-telling story-telling`, installs
+   dependencies, creates `.env` and verifies the keys. Everything below runs
+   from the project root.
 1. Read the rules you need from the table above. `story-formats` first if the
    shape is not decided, `narration` and `images` before writing anything.
 2. Confirm the environment: `.env` with `SARVAM_API_KEY` and `FAL_KEY`,

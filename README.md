@@ -6,9 +6,101 @@ Script, Sarvam AI voiceover, FLUX 2 artwork and a Remotion render, all driven by
 one `story.json`. Landscape for YouTube, vertical for Reels and Shorts. No bun,
 no ffmpeg.
 
+Ships four skills for **40+ AI coding agents** via
+[skills.sh](https://github.com/vercel-labs/skills), including Claude Code,
+Cursor, Codex, OpenCode, Cline, Windsurf, GitHub Copilot and Gemini CLI.
+
 ```
 context  ->  story.json  ->  voices + images + measured durations  ->  mp4
 ```
+
+## Quick install
+
+Three steps: install the skill, describe the video, get an mp4.
+
+**1. Install**
+
+```bash
+# GitHub shorthand
+npx skills add marketcalls/story-telling
+
+# Full GitHub URL
+npx skills add https://github.com/marketcalls/story-telling
+```
+
+[npx skills](https://github.com/vercel-labs/skills) auto-detects your agent and
+writes to the right directory.
+
+**2. Ask your agent**
+
+```
+Make me a sixty second cartoon explainer from this article: ./article.md
+```
+
+```
+Turn my notes into a thirty second vertical reel for Instagram, female voice
+```
+
+On the first run the agent notices the pipeline is not there yet, fetches it
+with `npx degit marketcalls/story-telling`, installs dependencies, creates
+`.env` and asks for your two keys. After that it writes the script, shows it to
+you for approval, then generates the voiceover and artwork.
+
+**3. Get the video**
+
+```
+out/<your-slug>.mp4
+```
+
+You need two keys before it can generate: `SARVAM_API_KEY` from
+[sarvam.ai](https://sarvam.ai) for narration and `FAL_KEY` from
+[fal.ai](https://fal.ai) for images. `OPENAI_API_KEY` is optional and only used
+if you want the script auto-drafted instead of written by the agent.
+
+### Other install options
+
+Install a specific skill only:
+
+```bash
+npx skills add marketcalls/story-telling -s story-telling
+npx skills add marketcalls/story-telling -s story-setup
+npx skills add marketcalls/story-telling -s story-new
+npx skills add marketcalls/story-telling -s story-render
+```
+
+List available skills before installing, or install globally across all
+projects:
+
+```bash
+npx skills add marketcalls/story-telling -l
+npx skills add marketcalls/story-telling -g
+```
+
+Prefer to start from the repo instead, and get the working example with it:
+
+```bash
+git clone https://github.com/marketcalls/story-telling
+cd story-telling && npm install
+cp .env.example .env
+```
+
+### Supported AI coding agents
+
+Skills install through [skills.sh](https://github.com/vercel-labs/skills), which
+supports 40+ agents. Each reads from its own directory:
+
+| Agent | Skills directory |
+|---|---|
+| Claude Code | `.claude/skills/` |
+| Cursor | `.agents/skills/` |
+| Codex | `.agents/skills/` |
+| OpenCode | `.agents/skills/` |
+| Cline | `.agents/skills/` |
+| Windsurf | `.agents/skills/` |
+| GitHub Copilot | `.agents/skills/` |
+| Gemini CLI | `.agents/skills/` |
+| Roo Code | `.agents/skills/` |
+| + 30 more | Auto-detected by `npx skills` |
 
 ## Quick start
 

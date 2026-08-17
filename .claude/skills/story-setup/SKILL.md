@@ -13,6 +13,41 @@ Prepare the project so `story-new` and `story-render` can run without surprises.
 
 ## Steps
 
+### Step 0: Bootstrap the project if it is not here
+
+The skills carry the craft: the rules, the schema and the story templates. The
+pipeline they drive, `cli/` and `src/`, lives in the project repo. When someone
+installs only the skills with `npx skills add`, that pipeline is missing and
+has to be fetched once.
+
+Detect it:
+
+```bash
+test -f cli/generate.ts && test -f src/Root.tsx && echo "project present" || echo "project missing"
+```
+
+If it is missing, look one level down as well, in case it was fetched before:
+
+```bash
+test -f story-telling/cli/generate.ts && echo "project in ./story-telling"
+```
+
+Still missing, fetch it. Tell the user what is about to be downloaded and
+where, then run one of these from the directory they want it in:
+
+```bash
+# Preferred: no git history, small download
+npx --yes degit marketcalls/story-telling story-telling
+
+# Fallback if degit is unavailable
+git clone --depth 1 https://github.com/marketcalls/story-telling story-telling
+```
+
+Then `cd story-telling` and continue with Step 1. Everything after this point
+runs from the project root, the directory holding `package.json`.
+
+If the current directory is already the project, skip all of this.
+
 ### Step 1: Check Node
 
 ```bash

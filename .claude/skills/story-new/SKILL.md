@@ -22,6 +22,15 @@ it will be published.
 
 ## Instructions
 
+0. Check the pipeline is present, since the skills can be installed without it:
+
+   ```bash
+   test -f cli/generate.ts && test -f src/Root.tsx && echo present || echo missing
+   ```
+
+   If missing, run the `story-setup` skill first. It fetches the project,
+   installs dependencies, creates `.env` and verifies the keys. Everything
+   below runs from the project root.
 1. Read the `story-telling` rules before writing anything:
    `rules/story-formats.md` to pick the shape, `rules/narration.md` for the
    script, `rules/images.md` for the prompts, `rules/pitfalls.md` for the
