@@ -37,6 +37,13 @@ composition, so nothing is cropped at render time.
 The edit model needs public URLs, so local files are uploaded to fal storage
 first. `uploadToFal` does that once per reference and caches the URL.
 
+Pass more than one photo of the same person when you have them. The model sees
+the face from several angles and the likeness holds across far more frames:
+
+```json
+{ "id": 9, "reference": ["face", "portrait"], "prompt": "Keep his face ..." }
+```
+
 ```ts
 const url = await uploadToFal("../photo/portrait.png");
 await editImage({

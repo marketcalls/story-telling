@@ -15,10 +15,12 @@ export const imageSchema = z.object({
   id: z.number().int().positive(),
   prompt: z.string().min(10),
   /**
-   * Key of an entry in `references`. When set, the image is produced by
-   * fal-ai/flux-2-pro/edit from that reference photo instead of text to image.
+   * One key, or several, from `references`. When set, the image is produced by
+   * fal-ai/flux-2-pro/edit from those reference photos instead of text to
+   * image. Passing two or three photos of the same person, from different
+   * angles, holds a likeness far better than one.
    */
-  reference: z.string().optional(),
+  reference: z.union([z.string(), z.array(z.string()).min(1).max(4)]).optional(),
 });
 
 export const statSchema = z.object({

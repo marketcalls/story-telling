@@ -21,10 +21,28 @@ export const TitleCard: React.FC<{
   accent: string;
   displayFont: string;
   textFont: string;
-}> = ({ eyebrow, headline, subline, sceneDuration, accent, displayFont, textFont }) => {
+  /** Set when a stat card shares this scene, so the title keeps clear of it. */
+  narrow?: boolean;
+}> = ({
+  eyebrow,
+  headline,
+  subline,
+  sceneDuration,
+  accent,
+  displayFont,
+  textFont,
+  narrow = false,
+}) => {
   const frame = useCurrentFrame();
   const { width, height } = useVideoConfig();
   const layout = getLayout(width, height);
+
+  // In a landscape frame the title holds the left column. That keeps it clear
+  // of a stat card in the top right, and off the subject, who is usually
+  // composed to one side. A full width headline runs across whatever is behind it.
+  const fullWidth = width - layout.safeX * 2;
+  const textWidth =
+    layout.orientation === "landscape" ? Math.round(fullWidth * 0.58) : fullWidth;
 
   const enter = interpolate(frame, [0, 26], [0, 1], {
     extrapolateLeft: "clamp",
@@ -46,8 +64,14 @@ export const TitleCard: React.FC<{
         justifyContent: "center",
         alignItems: "flex-start",
         padding: `${layout.safeY}px ${layout.safeX}px`,
-        // Leave the lower third to the subtitles.
-        paddingBottom: layout.subtitleBottom + layout.subtitleSize * 2.4,
+        // Leave the lower third to the subtitles, with clearance for a title
+        // block that wraps onto extra lines.
+        paddingBottom: layout.subtitleBottom + layout.subtitleSize * 3.2,
+        // In a vertical frame the stat card sits top centre, so drop the title.
+        paddingTop:
+          narrow && layout.orientation === "vertical"
+            ? layout.safeY + Math.round(220 * layout.scale)
+            : layout.safeY,
       }}
     >
       <Interactive.Div
@@ -87,7 +111,7 @@ export const TitleCard: React.FC<{
             letterSpacing: -Math.round(5 * layout.scale),
             color: "#FFFFFF",
             textShadow: "0 10px 40px rgba(0,0,0,0.75)",
-            maxWidth: width - layout.safeX * 2,
+            maxWidth: textWidth,
           }}
         >
           {headline}
@@ -100,9 +124,10 @@ export const TitleCard: React.FC<{
               fontFamily: fontFamily(textFont),
               fontWeight: 500,
               fontSize: layout.sublineSize,
+              lineHeight: 1.15,
               marginTop: Math.round(22 * layout.scale),
               color: "#C9CFDA",
-              maxWidth: width - layout.safeX * 2,
+              maxWidth: textWidth,
             }}
           >
             {subline}

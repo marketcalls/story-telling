@@ -56,6 +56,7 @@ const Scene: React.FC<{
           accent={accent}
           displayFont={displayFont}
           textFont={textFont}
+          narrow={Boolean(scene.stat)}
         />
       ) : null}
 

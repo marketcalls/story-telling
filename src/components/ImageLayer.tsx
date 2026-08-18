@@ -41,10 +41,14 @@ export const ImageLayer: React.FC<{
                 extrapolateLeft: "clamp",
                 extrapolateRight: "clamp",
               });
+        // The outgoing image fades across the same window the next one fades
+        // in over, so the two ramps overlap. Fading it out before the next
+        // image starts would leave both at zero for a frame, which reads as a
+        // black flash at every transition.
         const fadeOut =
           index === images.length - 1
             ? 1
-            : interpolate(frame, [end - crossFade, end], [1, 0], {
+            : interpolate(frame, [end, end + crossFade], [1, 0], {
                 extrapolateLeft: "clamp",
                 extrapolateRight: "clamp",
               });

@@ -159,12 +159,14 @@ const main = async () => {
           console.log(`  retry ${attempt}: ${error.message}`);
 
         if (image.reference) {
-          const referenceUrl = await resolveReference(image.reference);
-          console.log(`Editing image-${image.id} from "${image.reference}"...`);
+          const keys = Array.isArray(image.reference) ? image.reference : [image.reference];
+          const referenceUrls = [];
+          for (const key of keys) referenceUrls.push(await resolveReference(key));
+          console.log(`Editing image-${image.id} from ${keys.map((k) => `"${k}"`).join(", ")}...`);
           try {
             await editImage({
               prompt,
-              imageUrls: [referenceUrl],
+              imageUrls: referenceUrls,
               path: imagePath,
               imageSize,
               logs: options.logs,
@@ -176,7 +178,7 @@ const main = async () => {
             console.log("  explicit size rejected, retrying with auto");
             await editImage({
               prompt,
-              imageUrls: [referenceUrl],
+              imageUrls: referenceUrls,
               path: imagePath,
               imageSize: "auto",
               logs: options.logs,
@@ -210,10 +212,34 @@ const main = async () => {
   }
 
   // === Persist the measured durations ===
-  fs.writeFileSync(storyPath, `${JSON.stringify(story, null, 2)}\n`);
+  //
+  // Re-read the file first and write back only the fields this run produced.
+  // An image run can finish minutes after it started, and the story may have
+  // been edited in the meantime. Writing the whole in-memory copy back would
+  // silently discard those edits.
+  const onDisk = readStory(storyPath);
+  const measured = new Map(
+    story.scenes.map((scene) => [
+      scene.id,
+      {
+        audioDurationInSeconds: scene.audioDurationInSeconds,
+        durationInFrames: scene.durationInFrames,
+      },
+    ]),
+  );
 
-  const sceneFrames = story.scenes.map((scene) => scene.durationInFrames ?? 0);
-  const total = sceneFrames.reduce((a, b) => a + b, 0) + (story.outro?.durationInFrames ?? 0);
+  for (const scene of onDisk.scenes) {
+    const values = measured.get(scene.id);
+    if (values?.durationInFrames) {
+      scene.audioDurationInSeconds = values.audioDurationInSeconds;
+      scene.durationInFrames = values.durationInFrames;
+    }
+  }
+
+  fs.writeFileSync(storyPath, `${JSON.stringify(onDisk, null, 2)}\n`);
+
+  const sceneFrames = onDisk.scenes.map((scene) => scene.durationInFrames ?? 0);
+  const total = sceneFrames.reduce((a, b) => a + b, 0) + (onDisk.outro?.durationInFrames ?? 0);
 
   console.log(`\nUpdated ${storyPath}`);
   console.log(`Scenes: ${sceneFrames.join(", ")} frames`);

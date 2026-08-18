@@ -95,6 +95,24 @@ symptom is a repeated frame.
 regenerates all of it. Never commit `.env`, and never paste a key into
 `.claude/settings.local.json` permission rules where it is stored in plain text.
 
+## 15. Editing story.json while a generate run is in flight
+
+An image run can take half an hour. `generate` used to write its whole
+in-memory copy back at the end, so any edit made meanwhile was silently
+discarded: stat cards added during the run simply vanished from the file and
+from the render. It now re-reads the file and merges back only
+`durationInFrames` and `audioDurationInSeconds`. Still, prefer to finish
+editing before starting a long run, and verify a change landed by reading the
+file back rather than trusting that you wrote it.
+
+## 16. Cross fades that dip through black
+
+If the outgoing image finishes fading out at the exact frame the next one
+starts fading in, both sit at zero opacity and the transition flashes black.
+The two ramps have to overlap: fade the outgoing image out over the same window
+the incoming one fades in over, not over its own final frames. `ImageLayer`
+does this, but the same trap applies to any transition added later.
+
 ## Checklist before generating
 
 - [ ] Every figure in the narration traces to the given context
@@ -113,6 +131,8 @@ regenerates all of it. Never commit `.env`, and never paste a key into
 - [ ] `npm run typecheck` clean
 - [ ] `npx remotion versions` reports all packages correct
 - [ ] Watched end to end with sound, not just scrubbed
+- [ ] Checked a frame in the middle of an image transition, not only mid scene
+- [ ] Re-read story.json after any long generate run, to confirm edits survived
 - [ ] Subtitles land with the voice on the last scene, where drift shows first
 - [ ] No garbled text visible in any frame
 - [ ] Faces consistent across every scene that uses the same reference

@@ -42,10 +42,17 @@ generate an invalid story, and `calculateMetadata` refuses to render one.
 |---|---|---|
 | `id` | number | Unique across the whole story. Becomes `image-<id>.jpg`. |
 | `prompt` | string | Scene direction only. The house style is prepended automatically. |
-| `reference` | string | Optional. A key from `references`. Switches to the edit model. |
+| `reference` | string or array | Optional. One key from `references`, or several. Switches to the edit model. |
 
 Image ids are global, not per scene, because the outro points at one by id and
 because a frame can be reused in more than one scene.
+
+Passing several references holds a likeness far better than one, because the
+model sees the face from more than one angle:
+
+```json
+{ "id": 9, "reference": ["face", "portrait"], "prompt": "Keep his face ..." }
+```
 
 ## Voice
 

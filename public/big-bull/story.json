@@ -1,0 +1,590 @@
+{
+  "slug": "big-bull",
+  "compositionId": "BigBull",
+  "orientation": "landscape",
+  "fps": 30,
+  "title": {
+    "eyebrow": "THE BIG BULL",
+    "headline": "Rs 5,000 to a bet on India",
+    "subline": "The life of Rakesh Jhunjhunwala"
+  },
+  "voice": {
+    "speaker": "shubh",
+    "pace": 1.03,
+    "temperature": 0.62,
+    "languageCode": "en-IN"
+  },
+  "style": {
+    "artPrompt": "flat vector cartoon illustration, bold clean black outlines, vibrant saturated colours, expressive caricature faces with accurate individual likeness, warm Indian skin tones, simple graphic shapes, subtle cel shading, modern editorial cartoon poster style, cinematic composition, no text, no lettering, no numbers, no logos, no watermark, no signature",
+    "accent": "#FFD166",
+    "background": "#04060A",
+    "displayFont": "BricolageGrotesque",
+    "textFont": "Poppins"
+  },
+  "scenes": [
+    {
+      "id": 0,
+      "narration": "This is the life of Rakesh Jhunjhunwala. A curious boy, a chartered accountant, an aggressive trader, a famous bear, and finally the man India called its Big Bull.",
+      "images": [
+        {
+          "id": 47,
+          "prompt": "Caricature the SAME man shown in the reference photos and keep him instantly recognisable: a heavy set Indian man with a broad round face, wide forehead, full cheeks and a soft double chin, a thick bristly grey moustache, rimless rectangular spectacles, swept back salt and pepper hair. Same face, same moustache, same glasses in every frame. Wide cinematic hero shot with generous empty space on the left of the frame for a title. He stands on the right in a black Nehru jacket over a white shirt, arms folded, warm confident smile, a vast Mumbai skyline at sunrise behind him, golden light.",
+          "reference": [
+            "face",
+            "portrait"
+          ]
+        },
+        {
+          "id": 48,
+          "prompt": "A single sweeping visual of one life in four stages, left to right: a small boy with a newspaper, a young man at a chalk price board, a cartoon bear, and a charging golden bull, one continuous warm golden panorama over a city skyline."
+        }
+      ],
+      "stat": null,
+      "audioDurationInSeconds": 9.692,
+      "durationInFrames": 290
+    },
+    {
+      "id": 1,
+      "narration": "Usually it is one sentence. He entered the stock market with five thousand rupees and died a billionaire. True, and it misses almost everything.",
+      "images": [
+        {
+          "id": 1,
+          "prompt": "Caricature the SAME man shown in the reference photos and keep him instantly recognisable: a heavy set Indian man with a broad round face, wide forehead, full cheeks and a soft double chin, a thick bristly grey moustache, rimless rectangular spectacles, swept back salt and pepper hair. Same face, same moustache, same glasses in every frame. Hero portrait, chest up, warm confident smile, arms folded, standing before a vast glowing Mumbai skyline at golden hour.",
+          "reference": [
+            "face",
+            "portrait"
+          ]
+        },
+        {
+          "id": 2,
+          "prompt": "A small worn bundle of nineteen eighties Indian rupee notes on a wooden desk beside a brass paperweight, single warm lamp, deep shadows."
+        }
+      ],
+      "stat": null,
+      "audioDurationInSeconds": 7.19,
+      "durationInFrames": 215
+    },
+    {
+      "id": 2,
+      "narration": "Born nineteen sixty in Hyderabad, roots in Jhunjhunu, Rajasthan. The family moved to Mumbai when he was two. His father worked in the Income Tax Department.",
+      "images": [
+        {
+          "id": 3,
+          "prompt": "A nineteen sixties Bombay street seen from above, black and yellow taxis, double decker buses, art deco buildings, hazy morning light."
+        },
+        {
+          "id": 4,
+          "prompt": "A nineteen sixties Indian government office, wooden desks stacked with tied paper files, a ceiling fan turning slowly, dusty shafts of light."
+        }
+      ],
+      "stat": {
+        "value": "5 JULY 1960",
+        "label": "BORN IN HYDERABAD"
+      },
+      "audioDurationInSeconds": 7.997,
+      "durationInFrames": 239
+    },
+    {
+      "id": 3,
+      "narration": "So he never met the market in a textbook. He met it at home, where his father and his friends argued about shares while a small boy listened.",
+      "images": [
+        {
+          "id": 5,
+          "prompt": "A nineteen sixties middle class Bombay living room, three Indian men in vests and shirts arguing over a newspaper, a curious boy of eight sitting quietly on the floor listening, ceiling fan, green walls, warm nostalgic light."
+        },
+        {
+          "id": 6,
+          "prompt": "Close up of a curious Indian boy of eight, chin resting on his hands, eyes wide, listening intently, warm lamp light on his face."
+        }
+      ],
+      "stat": {
+        "value": "INCOME TAX",
+        "label": "HIS FATHER'S DEPARTMENT"
+      },
+      "audioDurationInSeconds": 5.944,
+      "durationInFrames": 178
+    },
+    {
+      "id": 4,
+      "narration": "One question would not leave him. Why does a share price move? His father did not lecture him. He said, read the paper, look for Gwalior Rayon.",
+      "images": [
+        {
+          "id": 7,
+          "prompt": "An Indian boy of ten lying on the floor with a financial newspaper spread open, tracing a column of numbers with his finger, ceiling fan above, afternoon light."
+        },
+        {
+          "id": 8,
+          "prompt": "An Indian father in a vest seated in a wooden chair handing a folded newspaper to his young son, both mid conversation, evening lamp light, nostalgic palette."
+        }
+      ],
+      "stat": {
+        "value": "GWALIOR RAYON",
+        "label": "THE FIRST STOCK HE TRACKED"
+      },
+      "audioDurationInSeconds": 8.264,
+      "durationInFrames": 247
+    },
+    {
+      "id": 5,
+      "narration": "His father set one condition. Get a qualification first. So he studied commerce at Sydenham College and qualified as a Chartered Accountant in January, nineteen eighty five.",
+      "images": [
+        {
+          "id": 9,
+          "prompt": "A stack of thick accountancy textbooks and a slide rule on a student desk under a single lamp, late night, quiet determined mood."
+        },
+        {
+          "id": 10,
+          "prompt": "Caricature the SAME man shown in the reference photos and keep him instantly recognisable, but younger, in his twenties: the same broad round face and full cheeks, a thick black moustache, large spectacles and thick black hair. Same facial structure as the reference. As a young commerce student in a plain white shirt walking out of a grand colonial college building in Mumbai, books under his arm, morning light.",
+          "reference": "young"
+        }
+      ],
+      "stat": {
+        "value": "CA, JAN 1985",
+        "label": "QUALIFIED BEFORE HE TRADED"
+      },
+      "audioDurationInSeconds": 8.299,
+      "durationInFrames": 248
+    },
+    {
+      "id": 6,
+      "narration": "Then he said he wanted the stock market. His father agreed, with a rule. Do not ask me for money, and do not ask my friends.",
+      "images": [
+        {
+          "id": 11,
+          "prompt": "Caricature the SAME man shown in the reference photos and keep him instantly recognisable, but younger, in his twenties: the same broad round face and full cheeks, a thick black moustache, large spectacles and thick black hair. Same facial structure as the reference. A young man in a white shirt standing across from his seated father in a modest Mumbai living room, both firm, mid conversation, dramatic evening light.",
+          "reference": "young"
+        },
+        {
+          "id": 12,
+          "prompt": "An open empty palm and a closed wallet on a table, symbolic, single hard key light, restrained palette."
+        }
+      ],
+      "stat": {
+        "value": "NO FAMILY MONEY",
+        "label": "THE ONE CONDITION"
+      },
+      "audioDurationInSeconds": 6.288,
+      "durationInFrames": 188
+    },
+    {
+      "id": 7,
+      "narration": "Nineteen eighty five. Five thousand rupees. No National Stock Exchange, no internet trading, no smartphones. Brokers ruled the floor, and the Sensex stood near one hundred and fifty.",
+      "images": [
+        {
+          "id": 13,
+          "prompt": "Caricature the SAME man shown in the reference photos and keep him instantly recognisable, but younger, in his twenties: the same broad round face and full cheeks, a thick black moustache, large spectacles and thick black hair. Same facial structure as the reference. Standing at the edge of a crowded nineteen eighties Bombay Stock Exchange trading ring, brokers shouting and waving paper slips, chalk boards behind, warm chaotic golden light.",
+          "reference": "young"
+        },
+        {
+          "id": 14,
+          "prompt": "A packed nineteen eighties trading floor seen from above, hundreds of brokers in white shirts, paper slips flying, blank chalk price boards on the walls."
+        }
+      ],
+      "stat": {
+        "value": "SENSEX ~150",
+        "label": "WHEN HE BEGAN, 1985"
+      },
+      "audioDurationInSeconds": 10.998,
+      "durationInFrames": 329
+    },
+    {
+      "id": 8,
+      "narration": "His first celebrated trade was Tata Tea. Around five thousand shares near forty three rupees. In roughly three months, it reached one hundred and forty three.",
+      "images": [
+        {
+          "id": 15,
+          "prompt": "A lush green tea estate on terraced hills at sunrise, women picking leaves, mist between the rows, warm optimistic light."
+        },
+        {
+          "id": 16,
+          "prompt": "Caricature the SAME man shown in the reference photos and keep him instantly recognisable, but younger, in his twenties: the same broad round face and full cheeks, a thick black moustache, large spectacles and thick black hair. Same facial structure as the reference. Looking up at a chalk price board with quiet satisfaction, arms folded, brokers blurred behind him, warm light.",
+          "reference": "young"
+        }
+      ],
+      "stat": {
+        "value": "Rs 43 to Rs 143",
+        "label": "TATA TEA, IN ABOUT 3 MONTHS"
+      },
+      "audioDurationInSeconds": 7.872,
+      "durationInFrames": 236
+    },
+    {
+      "id": 9,
+      "narration": "A profit near five lakh rupees, from a man who began with five thousand. The money mattered. The proof that his own analysis worked mattered more.",
+      "images": [
+        {
+          "id": 17,
+          "prompt": "A single small coin on the left and a tall stack of coins on the right, dramatic difference in scale, dark background, golden rim light."
+        }
+      ],
+      "stat": {
+        "value": "Rs 5 lakh",
+        "label": "PROFIT ON HIS FIRST BIG TRADE"
+      },
+      "audioDurationInSeconds": 8.196,
+      "durationInFrames": 245
+    },
+    {
+      "id": 10,
+      "narration": "Between eighty six and eighty nine he traded hard and made twenty to twenty five lakh. One early investment stood out. Sesa Goa, accumulated near twenty seven rupees.",
+      "images": [
+        {
+          "id": 18,
+          "prompt": "Caricature the SAME man shown in the reference photos and keep him instantly recognisable, but younger, in his twenties: the same broad round face and full cheeks, a thick black moustache, large spectacles and thick black hair. Same facial structure as the reference. Leaning back at a desk of paper order slips and a rotary telephone, the phone tucked under his chin, sleeves rolled up, confident, cool office light.",
+          "reference": "young"
+        },
+        {
+          "id": 19,
+          "prompt": "An open cast iron ore mine in Goa, deep red terraced earth, yellow excavators, an ore barge on the river beyond, hazy tropical afternoon."
+        }
+      ],
+      "stat": {
+        "value": "SESA GOA",
+        "label": "ACCUMULATED NEAR Rs 27"
+      },
+      "audioDurationInSeconds": 8.247,
+      "durationInFrames": 247
+    },
+    {
+      "id": 11,
+      "narration": "Then the budget of nineteen eighty nine. Sentiment was grim. He believed it would not be hostile to business, and he staked very nearly everything on that.",
+      "images": [
+        {
+          "id": 20,
+          "prompt": "A tense nineteen eighties Indian trading floor, brokers hunched and anxious, red marks on the boards, cold blue grey palette."
+        },
+        {
+          "id": 21,
+          "prompt": "Caricature the SAME man shown in the reference photos and keep him instantly recognisable, but younger, in his twenties: the same broad round face and full cheeks, a thick black moustache, large spectacles and thick black hair. Same facial structure as the reference. Standing alone against an anxious crowd, calm and certain, arms folded, a single warm light on him while everything around him is cold.",
+          "reference": "young"
+        }
+      ],
+      "stat": {
+        "value": "1989 BUDGET",
+        "label": "HE STAKED NEARLY EVERYTHING"
+      },
+      "audioDurationInSeconds": 7.021,
+      "durationInFrames": 210
+    },
+    {
+      "id": 12,
+      "narration": "He was worth about one crore before that budget. By the next day, roughly twenty. He was never only a patient value investor.",
+      "images": [
+        {
+          "id": 22,
+          "prompt": "A trading floor erupting in celebration, brokers throwing paper slips into the air, warm explosive golden light."
+        },
+        {
+          "id": 23,
+          "prompt": "Caricature the SAME man shown in the reference photos and keep him instantly recognisable, but younger, in his twenties: the same broad round face and full cheeks, a thick black moustache, large spectacles and thick black hair. Same facial structure as the reference. Roaring with laughter, both arms raised in triumph, paper slips falling around him like confetti, jubilant golden light.",
+          "reference": "young"
+        }
+      ],
+      "stat": {
+        "value": "Rs 20 crore",
+        "label": "OVERNIGHT, AFTER THE 1989 BUDGET"
+      },
+      "audioDurationInSeconds": 6.69,
+      "durationInFrames": 200
+    },
+    {
+      "id": 13,
+      "narration": "Then came Harshad Mehta. Stocks soared and liquidity felt endless. He looked at the euphoria and decided prices had left reality far behind.",
+      "images": [
+        {
+          "id": 24,
+          "prompt": "A vast shimmering soap bubble floating above a city skyline, beautiful and obviously fragile, warm light refracting through it."
+        }
+      ],
+      "stat": {
+        "value": "HARSHAD MEHTA",
+        "label": "THE EARLY NINETIES BULL RUN"
+      },
+      "audioDurationInSeconds": 7.021,
+      "durationInFrames": 210
+    },
+    {
+      "id": 14,
+      "narration": "Here is the irony. The man this country calls the Big Bull made one of the biggest fortunes of his life as a bear, short selling in ninety two.",
+      "images": [
+        {
+          "id": 25,
+          "prompt": "Caricature the SAME man shown in the reference photos and keep him instantly recognisable, but younger, in his twenties: the same broad round face and full cheeks, a thick black moustache, large spectacles and thick black hair. Same facial structure as the reference. Standing calm in a white shirt beside a huge stylised cartoon bear, a collapsing red chart on the wall behind, dramatic low angle, moody red and grey.",
+          "reference": "young"
+        },
+        {
+          "id": 26,
+          "prompt": "A giant soap bubble bursting above a city skyline, fragments scattering outward, red light flooding the scene, dramatic."
+        }
+      ],
+      "stat": {
+        "value": "1992",
+        "label": "SHORTED FROM AROUND 4,200"
+      },
+      "audioDurationInSeconds": 7.46,
+      "durationInFrames": 223
+    },
+    {
+      "id": 15,
+      "narration": "So he did not get rich buying Titan and waiting. Trading built the capital, investing multiplied it, and the trader paid for the investor he became.",
+      "images": [
+        {
+          "id": 27,
+          "prompt": "A crashing trading floor, brokers with their heads in their hands, papers scattered on the ground, cold harsh light."
+        },
+        {
+          "id": 28,
+          "prompt": "Caricature the SAME man shown in the reference photos and keep him instantly recognisable: a heavy set Indian man with a broad round face, wide forehead, full cheeks and a soft double chin, a thick bristly grey moustache, rimless rectangular spectacles, swept back salt and pepper hair. Same face, same moustache, same glasses in every frame. Watching the collapse from a quiet office window above the street, hands behind his back, unreadable expression, cool blue light.",
+          "reference": [
+            "face",
+            "office"
+          ]
+        }
+      ],
+      "stat": {
+        "value": "TRADER FIRST",
+        "label": "TRADING BUILT THE CAPITAL"
+      },
+      "audioDurationInSeconds": 6.461,
+      "durationInFrames": 193
+    },
+    {
+      "id": 16,
+      "narration": "Most people who get good at trading simply trade bigger. He went the other way, and began asking what a business could become in ten or twenty years.",
+      "images": [
+        {
+          "id": 29,
+          "prompt": "A fork in a road seen from above, one path a frantic blur of arrows, the other a long calm avenue of trees, warm even light."
+        },
+        {
+          "id": 30,
+          "prompt": "Caricature the SAME man shown in the reference photos and keep him instantly recognisable: a heavy set Indian man with a broad round face, wide forehead, full cheeks and a soft double chin, a thick bristly grey moustache, rimless rectangular spectacles, swept back salt and pepper hair. Same face, same moustache, same glasses in every frame. Turning away from a wall of flickering price screens toward a stack of company annual reports, decisive, warm side light.",
+          "reference": [
+            "face",
+            "office"
+          ]
+        }
+      ],
+      "stat": {
+        "value": "10 TO 20 YEARS",
+        "label": "THE QUESTION THAT CHANGED"
+      },
+      "audioDurationInSeconds": 6.959,
+      "durationInFrames": 208
+    },
+    {
+      "id": 17,
+      "narration": "He wanted a large opportunity, good management, room to scale, real earnings growth, a sensible price, and the hardest ingredient of all, patience.",
+      "images": [
+        {
+          "id": 31,
+          "prompt": "Six simple icons arranged as a clean isometric grid on a dark background, a wide horizon, a handshake, a staircase, a rising bar, a price tag and an hourglass, warm amber on navy, no text."
+        }
+      ],
+      "stat": {
+        "value": "PATIENCE",
+        "label": "THE HARDEST FILTER OF ALL"
+      },
+      "audioDurationInSeconds": 9.198,
+      "durationInFrames": 275
+    },
+    {
+      "id": 18,
+      "narration": "Titan defined him. The watch business was struggling and jewellery was overwhelmingly unorganised. But in jewellery trust decides everything, and the Tata name carried trust.",
+      "images": [
+        {
+          "id": 32,
+          "prompt": "A crowded traditional Indian jewellery bazaar lane, dozens of tiny unbranded shops, tangled wires overhead, busy afternoon light."
+        },
+        {
+          "id": 33,
+          "prompt": "A gleaming modern Indian jewellery showroom at night, families browsing bright glass counters, golden interior light, aspirational mood."
+        }
+      ],
+      "stat": {
+        "value": "TITAN",
+        "label": "THE BET THAT DEFINED HIM"
+      },
+      "audioDurationInSeconds": 8.778,
+      "durationInFrames": 263
+    },
+    {
+      "id": 19,
+      "narration": "He accumulated it around two thousand two to two thousand four, and then simply held. That one holding ended up worth thousands of crores. A two decade thesis.",
+      "images": [
+        {
+          "id": 34,
+          "prompt": "A twenty year staircase made of gold coins climbing into a bright sky, a small figure at the top, epic scale."
+        },
+        {
+          "id": 35,
+          "prompt": "Caricature the SAME man shown in the reference photos and keep him instantly recognisable: a heavy set Indian man with a broad round face, wide forehead, full cheeks and a soft double chin, a thick bristly grey moustache, rimless rectangular spectacles, swept back salt and pepper hair. Same face, same moustache, same glasses in every frame. Older, seated calmly in an office chair with folded hands, a long rising chart on the wall behind him, settled and content, warm light.",
+          "reference": [
+            "office",
+            "face"
+          ]
+        }
+      ],
+      "stat": {
+        "value": "2002-04",
+        "label": "ACCUMULATED, HELD ABOUT 20 YEARS"
+      },
+      "audioDurationInSeconds": 8.454,
+      "durationInFrames": 253
+    },
+    {
+      "id": 20,
+      "narration": "The portfolio ran far wider. Crisil, Lupin, Praj, Aptech, Star Health, Metro Brands, Nazara. Some spectacular, some not, and he never pretended to be infallible.",
+      "images": [
+        {
+          "id": 36,
+          "prompt": "A wall of eight framed abstract crest shapes in a grid, some brightly lit and some in shadow, clean editorial composition, warm amber palette, no text."
+        }
+      ],
+      "stat": {
+        "value": "NOT JUST TITAN",
+        "label": "CRISIL, LUPIN, PRAJ, NAZARA"
+      },
+      "audioDurationInSeconds": 11.91,
+      "durationInFrames": 357
+    },
+    {
+      "id": 21,
+      "narration": "In two thousand eight his portfolio fell roughly thirty percent. His warning was blunt. The worst mistakes happen in the best times, when success becomes overconfidence.",
+      "images": [
+        {
+          "id": 37,
+          "prompt": "Caricature the SAME man shown in the reference photos and keep him instantly recognisable: a heavy set Indian man with a broad round face, wide forehead, full cheeks and a soft double chin, a thick bristly grey moustache, rimless rectangular spectacles, swept back salt and pepper hair. Same face, same moustache, same glasses in every frame. Sitting through the crash in his office chair, tired but unbroken, grey city through the window behind him, muted palette.",
+          "reference": [
+            "office",
+            "face"
+          ]
+        },
+        {
+          "id": 38,
+          "prompt": "A figure walking confidently across a bright frozen lake with hairline cracks spreading beneath every step, seen from above, cold bright light."
+        }
+      ],
+      "stat": {
+        "value": "-30%",
+        "label": "PORTFOLIO IN THE 2008 CRISIS"
+      },
+      "audioDurationInSeconds": 8.959,
+      "durationInFrames": 268
+    },
+    {
+      "id": 22,
+      "narration": "He ran it through Rare Enterprises. R A from Rakesh, R E from Rekha, his wife. Investing family money bought him the rarest asset in finance. Time.",
+      "images": [
+        {
+          "id": 39,
+          "prompt": "Caricature the SAME man shown in the reference photos and keep him instantly recognisable: a heavy set Indian man with a broad round face, wide forehead, full cheeks and a soft double chin, a thick bristly grey moustache, rimless rectangular spectacles, swept back salt and pepper hair. Same face, same moustache, same glasses in every frame. Standing in a bright Mumbai office with the city skyline through tall glass windows, relaxed and at home, warm afternoon light.",
+          "reference": [
+            "office",
+            "face"
+          ]
+        },
+        {
+          "id": 40,
+          "prompt": "Caricature the SAME man shown in the reference photos and keep him instantly recognisable: a heavy set Indian man with a broad round face, wide forehead, full cheeks and a soft double chin, a thick bristly grey moustache, rimless rectangular spectacles, swept back salt and pepper hair. Same face, same moustache, same glasses in every frame. Standing beside a shelf of small brass deities and family photographs in his office, calm and reflective, warm interior light.",
+          "reference": [
+            "shrine",
+            "face"
+          ]
+        }
+      ],
+      "stat": {
+        "value": "RA + RE",
+        "label": "RAKESH AND REKHA, RARE"
+      },
+      "audioDurationInSeconds": 9.342,
+      "durationInFrames": 280
+    },
+    {
+      "id": 23,
+      "narration": "Governments changed and markets crashed, but one position appears again and again in his interviews. Not Titan. Not trading. His largest lifelong position was India.",
+      "images": [
+        {
+          "id": 41,
+          "prompt": "A huge stylised map of India rendered in glowing warm gold on a deep navy background, light radiating outward from it, no text and no labels."
+        },
+        {
+          "id": 42,
+          "prompt": "Caricature the SAME man shown in the reference photos and keep him instantly recognisable: a heavy set Indian man with a broad round face, wide forehead, full cheeks and a soft double chin, a thick bristly grey moustache, rimless rectangular spectacles, swept back salt and pepper hair. Same face, same moustache, same glasses in every frame. Standing before a vast window over Mumbai at sunrise, hands behind his back, looking out at the whole city, hopeful golden light.",
+          "reference": [
+            "face",
+            "office"
+          ]
+        }
+      ],
+      "stat": {
+        "value": "INDIA",
+        "label": "HIS LARGEST LIFELONG POSITION"
+      },
+      "audioDurationInSeconds": 9.921,
+      "durationInFrames": 297
+    },
+    {
+      "id": 24,
+      "narration": "Ninety eight percent of the money in the stock market is made by being a bull. That, from the man who got rich short selling.",
+      "images": [
+        {
+          "id": 43,
+          "prompt": "Caricature the SAME man shown in the reference photos and keep him instantly recognisable: a heavy set Indian man with a broad round face, wide forehead, full cheeks and a soft double chin, a thick bristly grey moustache, rimless rectangular spectacles, swept back salt and pepper hair. Same face, same moustache, same glasses in every frame. Standing beside a huge charging golden bull with one hand resting on its shoulder, both facing forward, triumphant sunrise light over Mumbai.",
+          "reference": [
+            "face",
+            "portrait"
+          ]
+        },
+        {
+          "id": 44,
+          "prompt": "A cartoon bear and a golden bull standing on the same hilltop at sunrise facing each other with mutual respect, warm cinematic light."
+        }
+      ],
+      "stat": {
+        "value": "98%",
+        "label": "OF THE MONEY IS MADE BY BULLS"
+      },
+      "audioDurationInSeconds": 6.193,
+      "durationInFrames": 185
+    },
+    {
+      "id": 25,
+      "narration": "From a boy asking why prices move, to five thousand rupees, to a lifetime bet on his own country. That is what the one sentence leaves out.",
+      "images": [
+        {
+          "id": 45,
+          "prompt": "A curious Indian boy in the foreground and a vast modern city skyline behind him, two eras layered in one frame, warm nostalgic golden light."
+        },
+        {
+          "id": 46,
+          "prompt": "Caricature the SAME man shown in the reference photos and keep him instantly recognisable: a heavy set Indian man with a broad round face, wide forehead, full cheeks and a soft double chin, a thick bristly grey moustache, rimless rectangular spectacles, swept back salt and pepper hair. Same face, same moustache, same glasses in every frame. Final wide hero shot, standing on a rising staircase of gold coins above the Mumbai skyline at sunrise, one hand raised, a charging golden bull beside him.",
+          "reference": [
+            "face",
+            "portrait"
+          ]
+        }
+      ],
+      "stat": {
+        "value": "Rs 5,000",
+        "label": "TO A LIFETIME BET ON INDIA"
+      },
+      "audioDurationInSeconds": 6.88,
+      "durationInFrames": 206
+    }
+  ],
+  "outro": {
+    "headline": "India's Big Bull",
+    "subline": "RAKESH JHUNJHUNWALA",
+    "imageId": 46,
+    "durationInFrames": 105
+  },
+  "references": {
+    "face": "../photo/rakesh1.jpg",
+    "office": "../photo/rakesh2.jpg",
+    "shrine": "../photo/rakesh3.jpg",
+    "portrait": "../photo/2026-08-17_20-40-46.png",
+    "young": "../photo/young rakesh.jpg"
+  },
+  "music": null
+}

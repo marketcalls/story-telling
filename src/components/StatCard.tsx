@@ -27,6 +27,14 @@ export const StatCard: React.FC<{
   const layout = getLayout(width, height);
   const isVertical = layout.orientation === "vertical";
 
+  // The value is set in a fixed size, so step it down for longer strings
+  // rather than letting a name like "NO FAMILY MONEY" run past the safe area.
+  const comfortable = isVertical ? 9 : 12;
+  const valueSize =
+    stat.value.length <= comfortable
+      ? layout.statValueSize
+      : Math.round(layout.statValueSize * (comfortable / stat.value.length) ** 0.55);
+
   const opacity = Math.min(
     interpolate(frame, [16, 34], [0, 1], {
       extrapolateLeft: "clamp",
@@ -75,7 +83,7 @@ export const StatCard: React.FC<{
           style={{
             fontFamily: fontFamily(displayFont),
             fontWeight: 800,
-            fontSize: layout.statValueSize,
+            fontSize: valueSize,
             lineHeight: 1,
             letterSpacing: -3,
             color: accent,
